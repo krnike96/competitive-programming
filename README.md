@@ -1,0 +1,102 @@
+# Competitive Programming
+
+[![GitHub Repo](https://img.shields.io/badge/GitHub-competitive--programming-181717?style=for-the-badge&logo=github)](https://github.com/krnike96/competitive-programming)
+[![Last Commit](https://img.shields.io/github/last-commit/krnike96/competitive-programming?style=for-the-badge&logo=github&color=blue)](https://github.com/krnike96/competitive-programming/commits/main)
+[![Repo Size](https://img.shields.io/github/repo-size/krnike96/competitive-programming?style=for-the-badge&logo=github&color=2ea44f)](https://github.com/krnike96/competitive-programming)
+[![Java](https://img.shields.io/badge/Java-248_files-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](#languages-and-templates)
+[![C++](https://img.shields.io/badge/C++-3_files-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)](#languages-and-templates)
+
+Personal archive of competitive programming solutions, contest submissions, and templates across Codeforces, AtCoder, CSES, and CodeChef, written primarily in Java with fast I/O.
+
+---
+
+## Platforms
+
+| Platform | Badge | Directory | Tracked Files | Focus |
+| :--- | :--- | :--- | :--- | :--- |
+| Codeforces | [![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=flat-square&logo=codeforces&logoColor=white)](https://codeforces.com/) | [`codeforces/`](./codeforces) | 225 | Rating ladders (up to 1600), rounds, and ICPC Gym |
+| AtCoder | [![AtCoder](https://img.shields.io/badge/AtCoder-222222?style=flat-square)](https://atcoder.jp/) | [`atcoder/`](./atcoder) | 20 | AtCoder Beginner Contests and general practice |
+| CSES | [![CSES](https://img.shields.io/badge/CSES-374151?style=flat-square)](https://cses.fi/problemset/) | [`cses/`](./cses) | 4 | Classic algorithms, range queries, and math |
+| CodeChef | [![CodeChef](https://img.shields.io/badge/CodeChef-5B4638?style=flat-square&logo=codechef&logoColor=white)](https://www.codechef.com/) | `codechef/` | 0 (prepared) | Contest and general practice folders |
+
+---
+
+## Repository Structure
+
+```text
+competitive-programming/
+├── atcoder/
+│   ├── contest/                  # 19 solutions (ABC466, ABC469, ABC474, etc.)
+│   └── general/                  # 1 solution (ABC119 D - LazyFaith)
+├── codechef/                     # Local workspace directories (untracked while empty)
+│   ├── contest/
+│   └── general/
+├── codeforces/
+│   ├── contest/                  # 101 contest and Gym solutions (rounds 2244-2295, ICPC Bootcamp 5)
+│   ├── max1KRating/              # 106 files (104 Java solutions, 1 C++ solution, 1 C++ template)
+│   ├── max1200Rating/            # 14 Java solutions
+│   ├── max1400Rating/            # Prepared local directory (currently empty)
+│   ├── max1600Rating/            # 3 Java solutions
+│   └── TimePenalty.java          # Standalone Codeforces problem
+├── cses/                         # 4 Java solutions (range queries, prefix sums, divisors)
+├── .gitignore                    # Ignores .cph metadata and compiled *.class files
+├── README.md
+├── Template.java                 # Root Java fast I/O starter template
+└── template.cpp                  # Root C++ fast I/O starter template
+```
+
+---
+
+## Progress and History
+
+Based on the repository's git history (from July 24, 2026 to December 11, 2026):
+
+- **Total Tracked Source Files:** 251 (`248` `.java` files and `3` `.cpp` files, including root templates and `codeforces/max1KRating/cpp.cpp`).
+- **Codeforces Practice Ladders:** Problems are organized by target difficulty tier (`max1KRating`, `max1200Rating`, `max1400Rating`, `max1600Rating`), with solutions promoted between tiers as needed.
+- **Contest Participation:** Regular commits covering Codeforces rounds (including contests 2244 through 2295 and `codeforces_gym_icpc_bootcamp_5`) and AtCoder Beginner Contests (ABC466, ABC469, ABC474).
+- **CSES Problem Set:** Focused practice on foundational topics (`CountDivisors`, `StaticRangeSumQueries`, `SubarraySumsIi`, and `ForestQueries`).
+
+---
+
+## Languages and Templates
+
+### Java (Primary)
+
+The root starter template is available at [`Template.java`](./Template.java). Solutions use a custom fast I/O wrapper built around `BufferedReader`, `StringTokenizer`, and `StringBuilder` with typed input helpers (`nextInt`, `nextLong`, `nextDouble`, `nextChar`, `nextLine`, `nextIntArray`, `nextLongArray`) to handle large test suites within strict time limits.
+
+Compile and run any Java solution locally:
+
+```bash
+javac path/to/ProblemName.java
+java -cp path/to ProblemName
+```
+
+### C++ (Secondary)
+
+The root starter template is available at [`template.cpp`](./template.cpp) (matching [`codeforces/max1KRating/cpp.cpp`](./codeforces/max1KRating/cpp.cpp)), using `<bits/stdc++.h>`, `long long` as the default `int` type, newline macro `#define endl '\n'`, and untied `cin`/`cout` streams.
+
+Compile and run a C++ solution locally:
+
+```bash
+g++ -std=c++17 -O2 path/to/solution.cpp -o solution
+./solution
+```
+
+---
+
+## Tooling and `.gitignore`
+
+Local test-case metadata generated by Competitive Programming Helper (`.cph/`) and compiled Java bytecode (`*.class`) are excluded from version control via [`.gitignore`](./.gitignore) so only source files are tracked.
+
+---
+
+## Commit Convention
+
+Commits follow a consistent format describing the platform, contest or problem IDs, and problem indices:
+
+```text
+feat: codeforces - <problem_id>
+feat: codeforces_contest_<contest_id> - <problems>
+feat: atcoder_beginner_contest_<contest_id> - <problems>
+refactor: moved <problems> to <rating> rating
+```
